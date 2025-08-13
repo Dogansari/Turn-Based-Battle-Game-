@@ -1,0 +1,1 @@
+This project is a two-player turn-based battle game developed in Python. Player turns and attack power are randomly determined to add dynamism to the game. User inputs are validated to prevent invalid entries. The game features real-time health tracking and a winner determination mechanism.
